@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# the user_id -> Codeforces handle mapping and the raw API cache
+data/private/
+data/cache/
+
+materials/
+report/
+*.zip

@@ -1,0 +1,32 @@
+[project]
+name = "cf-recovery"
+version = "1.0.0"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "streamlit>=1.68.0",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.6",
+    "jupytext>=1.19.7",
+    "nbconvert>=7.17.2",
+]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+ignore = ["notebooks"]
