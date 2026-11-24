@@ -1,0 +1,38 @@
+{
+  "source": "Codeforces API, https://codeforces.com/apiHelp",
+  "fetched_at_utc": "2026-11-24T21:02:41Z",
+  "window": [
+    "2025-10-01",
+    "2026-10-12"
+  ],
+  "rounds": 45,
+  "users": 156131,
+  "skipped_rounds": {
+    "2216": {
+      "name": "Codeforces Round 1092 (Unrated, Div. 2, Based on THUPC 2026 \u2014 Finals)",
+      "reason": "contestId: Rating changes are unavailable for this contest"
+    }
+  },
+  "files": {
+    "contests.csv": {
+      "rows": 45,
+      "bytes": 2476,
+      "sha256": "88d501f585ea391874a93e772afa42e151d2f5adfabaa82911be47032ce51a5b"
+    },
+    "problems.csv": {
+      "rows": 305,
+      "bytes": 22642,
+      "sha256": "a162e6ddece8cab1a5e7760697ff9ccbff14fd986429f45ef0ffe4b7d216e44b"
+    },
+    "rating_changes.csv.gz": {
+      "rows": 599637,
+      "bytes": 5267722,
+      "sha256": "24591c586de5e4f2b949c5d8eb0cf381478f44705b261682a052c0243997cf79"
+    },
+    "submissions.csv.gz": {
+      "rows": 2767294,
+      "bytes": 36524836,
+      "sha256": "81149560569140fa11168fc765aa82b28c6f4973360b091d3225968309f350b5"
+    }
+  }
+}

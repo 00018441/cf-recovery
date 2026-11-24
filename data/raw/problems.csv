@@ -1,0 +1,306 @@
+contest_id,problem_index,name,rating,points,tags
+2155,A,El fucho,800,500.0,implementation;math
+2155,B,Abraham's Great Escape,1100,1000.0,constructive algorithms;graphs
+2155,C,The Ancient Wizards' Capes,1600,1750.0,brute force;greedy;implementation
+2155,D,Batteries,1800,2000.0,brute force;constructive algorithms;graph matchings;graphs;interactive;math
+2155,E,Mimo & Yuyu,2200,2250.0,games;greedy;math
+2155,F,Juan's Colorful Tree,2800,3000.0,data structures;dfs and similar;dsu;graphs;meet-in-the-middle;trees
+2153,A,Circle of Apple Trees,800,500.0,greedy;sortings
+2153,B,Bitwise Reversion,800,750.0,bitmasks;greedy
+2153,C,Symmetrical Polygons,1500,1250.0,constructive algorithms;geometry;greedy;implementation;sortings
+2153,D,Not Alone,1800,1750.0,dp;greedy
+2153,E,Zero Trailing Factorial,2400,2250.0,brute force;math;number theory
+2153,F,Odd Queries on Odd Array,2900,3250.0,bitmasks;brute force;data structures;implementation;trees
+2160,A,MEX Partition,800,500.0,math
+2160,B,Distinct Elements,1100,1000.0,greedy;math
+2160,C,Reverse XOR,1300,1250.0,bitmasks
+2160,D,MAD Interactive Problem,1700,1750.0,constructive algorithms;greedy;interactive;math
+2160,E,Rectangles,2100,2500.0,brute force;dp;greedy;implementation;two pointers
+2160,F,Twin Polynomials,2300,2500.0,combinatorics;dp;graphs;math
+2160,G1,Inverse Minimum Partition (Easy Version),2500,2500.0,binary search;data structures;dp;geometry;greedy;math;two pointers
+2160,G2,Inverse Minimum Partition (Hard Version),3200,2750.0,data structures;dp;greedy
+2154,A,Notelock,800,500.0,greedy;two pointers
+2154,B,Make it Zigzag,1000,1000.0,constructive algorithms;greedy
+2154,C1,No Cost Too Great (Easy Version),1400,1250.0,greedy;implementation;math;number theory
+2154,C2,No Cost Too Great (Hard Version),2000,1000.0,greedy;math;number theory
+2154,D,Catshock,1900,1750.0,constructive algorithms;dfs and similar;graphs;trees;two pointers
+2154,E,No Mind To Think,2500,2500.0,binary search;divide and conquer;greedy;sortings;ternary search;two pointers
+2154,F1,Bombing (Easy Version),2700,2250.0,brute force;combinatorics;constructive algorithms;implementation;math
+2154,F2,Bombing (Hard Version),3300,1750.0,combinatorics;dp
+2156,A,Pizza Time,800,500.0,brute force;constructive algorithms;greedy
+2156,B,Strange Machine,1000,750.0,binary search;brute force;greedy;implementation
+2156,C,Maximum GCD on Whiteboard,1400,1500.0,greedy;math;number theory
+2156,D,Find the Last Number,1900,2000.0,binary search;bitmasks;constructive algorithms;interactive
+2156,E,Best Time to Buy and Sell Stock,2500,2750.0,binary search;brute force;data structures;dp;games;graphs;greedy
+2156,F1,Strange Operation (Easy Version),2300,3250.0,brute force;data structures;greedy;implementation;sortings
+2156,F2,Strange Operation (Hard Version),3100,3250.0,data structures;greedy;trees
+2163,A,Souvlaki VS. Kalamaki,800,500.0,brute force;greedy;math;sortings
+2163,B,Siga ta Kymata,1700,1000.0,constructive algorithms;greedy;implementation;math
+2163,C,Monopati,1500,1250.0,brute force;combinatorics;dp;math;two pointers
+2163,D1,Diadrash (Easy Version),2100,1500.0,binary search;brute force;divide and conquer;implementation;interactive
+2163,D2,Diadrash (Hard Version),2500,1250.0,binary search;interactive;math;sortings
+2163,E,Plegma,2700,2750.0,bitmasks;combinatorics;communication;interactive
+2166,A,Same Difference,800,500.0,brute force;greedy;strings
+2166,B,Tab Closing,900,750.0,math
+2166,C,Cyclic Merging,1300,1000.0,constructive algorithms;data structures;dsu;greedy
+2166,D,Marble Council,1900,1500.0,dp;math
+2166,E,Binary Wine,2000,2000.0,bitmasks;dp;greedy;math
+2166,F,Path Split,2600,3000.0,data structures;graph matchings;greedy
+2158,A,Suspension,800,500.0,constructive algorithms;greedy;math
+2158,B,Split,1200,1250.0,constructive algorithms;greedy;math
+2158,C,Annoying Game,1400,1500.0,dp;games;greedy
+2158,D,Palindrome Flipping,2000,2000.0,brute force;constructive algorithms;graphs;implementation;shortest paths;strings
+2158,E,Sink,2600,2750.0,data structures;divide and conquer;dsu;graphs;implementation
+2158,F1,Distinct GCDs (Easy Version),2600,2500.0,constructive algorithms;graphs;math;number theory
+2158,F2,Distinct GCDs (Hard Version),3000,1000.0,combinatorics;constructive algorithms;graphs;math;number theory
+2173,A,Sleeping Through Classes,800,500.0,greedy;implementation
+2173,B,Niko's Tactical Cards,1100,1000.0,dp;greedy;math
+2173,C,Kanade's Perfect Multiples,1400,1250.0,brute force;constructive algorithms;greedy;number theory
+2173,D,Taiga's Carry Chains,1900,1750.0,bitmasks;brute force;dp;greedy;math
+2173,E,Shiro's Mirror Duel,2200,2250.0,constructive algorithms;greedy;interactive;probabilities;sortings
+2173,F,Isla's Memory Thresholds,2600,3000.0,binary search;brute force;data structures;divide and conquer;math
+2175,A,Little Fairy's Painting,800,500.0,implementation
+2175,B,XOR Array,1300,750.0,constructive algorithms;math
+2175,C,Needle in a Haystack,1200,1250.0,greedy;strings
+2175,D,Wishing Cards,1900,2000.0,dp;greedy
+2175,E1,Beautiful Patterns (Easy Version),2400,2250.0,combinatorics;math;probabilities
+2175,E2,Beautiful Patterns (Hard Version),2500,500.0,combinatorics;math;probabilities
+2175,F,Secret Message,3400,3500.0,data structures;implementation;trees
+2176,A,Operations with Inversions,800,500.0,greedy;implementation;math
+2176,B,Optimal Shifts,1000,1000.0,bitmasks;greedy;strings
+2176,C,Odd Process,1300,1500.0,greedy;sortings
+2176,D,Fibonacci Paths,1800,2000.0,data structures;dp;graphs;sortings
+2176,E,Remove at the lowest cost,2400,2500.0,data structures;dfs and similar;dp;dsu;greedy;implementation;trees
+2176,F,Omega Numbers,2400,2750.0,bitmasks;combinatorics;dp;math;number theory
+2191,A,Array Coloring,800,500.0,constructive algorithms
+2191,B,MEX Reordering,1000,1000.0,constructive algorithms;sortings
+2191,C,Sorting Game,1200,1250.0,games
+2191,D1,Sub-RBS (Easy Version),1400,1500.0,constructive algorithms
+2191,D2,Sub-RBS (Hard Version),1900,1250.0,dp;games
+2191,E,Comparable Permutations,2300,2750.0,interactive;two pointers
+2191,F,Prufer Vertex,2500,3250.0,combinatorics;number theory
+2191,G,Median Permutation,3200,3750.0,combinatorics
+2189,A,Table with Numbers,800,500.0,greedy;implementation
+2189,B,The Curse of the Frog,1200,1000.0,constructive algorithms;greedy;math
+2189,C1,XOR Convenience (Easy Version),1300,1250.0,bitmasks;constructive algorithms;math
+2189,C2,XOR-convenience (Hard Version),1800,750.0,bitmasks;constructive algorithms;math
+2189,D1,Little String (Easy Version),1900,2000.0,combinatorics;dp;greedy;math;number theory
+2189,D2,Little String (Hard Version),2200,750.0,combinatorics;dp;greedy;math;number theory
+2189,E,Majority Wins?,2600,2500.0,constructive algorithms;greedy;math;strings
+2189,F,Zhora the Vacuum Cleaner,2800,3250.0,data structures;dfs and similar;dp;greedy;implementation;sortings;trees
+2188,A,Divisible Permutation,800,500.0,constructive algorithms
+2188,B,Seats,1000,1000.0,greedy
+2188,C,Restricted Sorting,1300,1500.0,greedy;sortings
+2188,D,Shortest Statement Ever,1800,2000.0,bitmasks;constructive algorithms;dp;greedy;math
+2188,E,Jerry and Tom,2300,2500.0,data structures;dfs and similar;games;graphs;greedy;trees
+2188,F,Cool Problem,2600,2750.0,bitmasks;dp;math
+2188,G,Doors and Keys,3500,3000.0,dp
+2194,A,Lawn Mower,800,500.0,greedy;math
+2194,B,Offshores,1000,1000.0,greedy;implementation;math
+2194,C,Secret message,1300,1750.0,bitmasks;brute force;dp;math;number theory
+2194,D,Table Cut,1600,2000.0,constructive algorithms;greedy;implementation
+2194,E,The Turtle Strikes Back,2000,2500.0,dp;graphs;greedy;implementation
+2194,F1,Again Trees... (Easy Version),2300,1750.0,bitmasks;dfs and similar;dp;trees
+2194,F2,Again Trees... (hard version),3000,1750.0,bitmasks;data structures;dfs and similar;dp;fft;trees
+2197,A,Friendly Numbers,800,500.0,binary search;brute force;expression parsing;math;schedules
+2197,B,Array and Permutation,1100,1000.0,implementation;schedules;sortings;two pointers
+2197,C,Game with a Fraction,1200,1250.0,games;greedy;math
+2197,D,Another Problem about Beautiful Pairs,1600,1500.0,brute force;data structures;divide and conquer;math;number theory
+2197,E1,Interactive Graph (Simple Version),1800,1500.0,binary search;combinatorics;dfs and similar;dp;graphs;interactive
+2197,E2,Interactive Graph (Hard Version),2000,1500.0,combinatorics;dfs and similar;dp;graphs;interactive
+2197,F,Double Bracket Sequence,2500,4000.0,data structures;dp;flows;greedy
+2192,A,String Rotation Game,800,500.0,brute force;strings
+2192,B,Flipping Binary String,1000,1000.0,constructive algorithms;strings
+2192,C,All-in-one Gun,1300,1250.0,binary search;greedy;math
+2192,D,Cost of Tree,1800,1750.0,dp;greedy;trees
+2192,E,Swap to Rearrange,2100,2250.0,constructive algorithms;dfs and similar;graph matchings;graphs;greedy;strings
+2192,F,Fish Fight,2900,3000.0,dp;math;probabilities
+2202,A,Parkour Design,800,750.0,math
+2202,B,ABAB Construction,1200,1250.0,dp;greedy;implementation
+2202,C1,Lost Civilization (Easy Version),1300,1000.0,data structures;dsu;greedy
+2202,C2,Lost Civilization (Hard Version),1700,750.0,data structures;dp;dsu;greedy
+2202,D,Recollect Numbers,1700,1750.0,constructive algorithms;implementation
+2202,E,Rigged Bracket Sequence,2000,2500.0,dp
+2202,F,Binary Not Search and Queries,2500,3000.0,data structures;greedy
+2202,G1,Monotone Monochrome Matrices (Easy Version),2500,2750.0,data structures
+2202,G2,Monotone Monochrome Matrices (Hard Version),2800,2500.0,data structures
+2205,A,Simons and Making It Beautiful,800,500.0,brute force;constructive algorithms
+2205,B,Simons and Cakes for Success,800,750.0,implementation;math
+2205,C,Simons and Posting Blogs,1500,1250.0,greedy;sortings
+2205,D,Simons and Beating Peaks,1700,1750.0,data structures;divide and conquer;dp;greedy;implementation;trees
+2205,E,Simons and Dividing the Rhythm,2100,2500.0,combinatorics;data structures;dp;dsu;math;string suffix structures;strings
+2205,F,Simons and Reconstructing His Roads,2400,2750.0,constructive algorithms;data structures;dsu;graphs
+2205,G,Simons and Diophantus Equation,3000,3250.0,bitmasks;brute force;data structures;math;number theory
+2208,A,Bingo Candies,800,500.0,constructive algorithms;math
+2208,B,Cyclists,1100,1000.0,brute force;games;greedy;implementation;math;sortings
+2208,C,Stamina and Tasks,1300,1250.0,dp;greedy;math
+2208,D1,Tree Orientation (Easy Version),1800,1250.0,constructive algorithms;dfs and similar;dsu;graphs;greedy;matrices;trees
+2208,D2,Tree Orientation (Hard Version),2200,1250.0,dfs and similar;dsu;graphs;greedy;sortings;trees
+2208,E,Counting Cute Arrays,2700,3000.0,combinatorics;dp
+2209,A,Flip Flops,800,500.0,greedy
+2209,B,Array,900,750.0,greedy
+2209,C,Find the Zero,1400,1500.0,constructive algorithms;interactive
+2209,D,Ghostfires,1800,1750.0,constructive algorithms;greedy
+2209,E,A Trivial String Problem,2200,2250.0,brute force;dp;hashing;string suffix structures;strings
+2209,F,Dynamic Values And Maximum Sum,2700,3000.0,data structures;greedy;implementation;trees
+2210,A,A Simple Sequence,800,500.0,constructive algorithms;dp;greedy;number theory
+2210,B,Simply Sitting on Chairs,900,1000.0,data structures;greedy
+2210,C1,A Simple GCD Problem (Easy Version),1200,1250.0,greedy;number theory
+2210,C2,A Simple GCD Problem (Hard Version),2100,1000.0,dp;greedy;number theory
+2210,D,A Simple RBS Problem,2100,2250.0,constructive algorithms;math;strings;trees
+2210,E,Binary Strings are Simple?,2700,2750.0,constructive algorithms;implementation;interactive;number theory
+2210,F,A Simple Problem,2800,3500.0,binary search;data structures;greedy;math;trees
+2217,A,The Equalizer,800,500.0,math
+2217,B,Flip the Bit (Easy Version),1000,1000.0,greedy;implementation
+2217,C,Grid Covering,1300,1500.0,chinese remainder theorem;math;number theory
+2217,D,Flip the Bit (Hard Version),1900,1500.0,greedy;implementation;math
+2217,E,Definitely Larger,2100,2000.0,binary search;constructive algorithms;data structures;graphs;greedy;sortings
+2217,F,Interval Game,2400,2750.0,bitmasks;combinatorics;constructive algorithms;dp;games;greedy;math;probabilities
+2217,G,Down the Pivot,2600,3250.0,combinatorics;dp;math;trees
+2217,H,Closer,2800,3750.0,dfs and similar;dp;trees
+2220,A,Blocked,800,500.0,greedy;sortings
+2220,B,OIE Excursion,1200,1000.0,greedy
+2220,C,Grid L,1400,1500.0,brute force;math
+2220,D1,Unique Values (Easy version),1900,1000.0,binary search;interactive
+2220,D2,Unique Values (Hard version),2000,1000.0,binary search;interactive
+2220,E,Coloring a Red Black Tree,2300,2500.0,dp;greedy;probabilities;sortings;trees
+2220,F,MEX Replacement on Tree,2700,3000.0,
+2226,A,Disturbing Distribution,800,500.0,greedy;math
+2226,B,Everything Everywhere,900,750.0,greedy;math;number theory
+2226,C,Mental Monumental (Easy Version),1500,1500.0,binary search;data structures;greedy;math;two pointers
+2226,D,Reserved Reversals,1900,2000.0,constructive algorithms;dp;greedy;math
+2226,E,Mental Monumental (Hard Version),2300,2500.0,data structures;greedy;math;two pointers
+2226,F,Inversion Invasion,2800,2500.0,math;number theory
+2226,G,Stop Spot,3000,2500.0,implementation;strings;trees
+2224,A,Zhily and Array Operating,800,500.0,constructive algorithms;greedy
+2224,B,Zhily and Mex and Max,1200,750.0,constructive algorithms;greedy;math;sortings
+2224,C,Zhily and Bracket Swapping,1300,1000.0,constructive algorithms;greedy
+2224,D,Zhily and Barknights,1600,1250.0,binary search;data structures;math;sortings;two pointers
+2224,E,Zhily and Signpost,2300,2250.0,chinese remainder theorem;dp;math;number theory;trees
+2224,F,Zhily and Cycle,2800,3500.0,data structures;graphs;greedy
+2228,A,Marisa Steals Reimu's Takeout,800,500.0,greedy;implementation
+2228,B,Remilia Plays Soku,1100,750.0,games;implementation
+2228,C1,Cirno and Number (Easy Version),1500,1500.0,binary search;brute force;dp;greedy;implementation
+2228,C2,Cirno and Number (Hard Version),1600,1000.0,binary search;dfs and similar;dp;greedy;implementation
+2228,D,"Sanae, Cross and Color",1900,2500.0,binary search;data structures;implementation
+2228,E1,Amanojaku and Sequence (Easy Version),2400,2000.0,combinatorics;math
+2228,E2,Amanojaku and Sequence (Hard Version),2500,1500.0,combinatorics;data structures;implementation;math
+2228,F,Momoyo and the Network,2700,3500.0,binary search;dfs and similar;divide and conquer;dp;trees
+2231,A,Construct an Array,800,500.0,constructive algorithms
+2231,B,Another Sorting Problem,1100,1000.0,constructive algorithms
+2231,C,Chipmunk Theo and Equality,1400,1250.0,implementation;sortings
+2231,D,Maximum Prefix Sums,1900,2000.0,constructive algorithms;greedy;implementation;two pointers
+2231,E,Graph Cutting,2300,2500.0,dfs and similar;dp;math;trees
+2231,F,Quadratic Jumps,2600,2750.0,brute force;constructive algorithms;greedy;math;number theory
+2232,A,Convergence,800,500.0,greedy;sortings
+2232,B,Cake Leveling,900,1000.0,binary search;greedy;math
+2232,C1,Seating Arrangement (Easy Version),1300,750.0,binary search;dp;greedy;two pointers
+2232,C2,Seating Arrangement (Hard Version),1600,1000.0,binary search;greedy;math;two pointers
+2232,D,Magical Tiered Cake,2000,2000.0,constructive algorithms;dfs and similar;dp;greedy
+2232,E,Snaking Arrangement,2600,2750.0,combinatorics;constructive algorithms
+2232,F,The Cake Is a Lie,3000,3250.0,greedy;math;number theory
+2234,A,"Euclid, Sequence and Two Numbers",800,500.0,math;number theory;sortings
+2234,B,"Palindrome, Twelve and Two Terms",800,750.0,brute force;constructive algorithms;math
+2234,C,"Vessels, Heights and Two Versions (Easy Version)",1200,1250.0,dfs and similar;dsu;greedy;implementation;two pointers
+2234,D,"XOR, Expression and Two Binary Numbers",1500,1750.0,bitmasks;divide and conquer;dp;math;number theory
+2234,E,"Vlad, Misha and Two Arrays",2100,2500.0,brute force;combinatorics;dfs and similar;divide and conquer;math
+2234,F,"Vessels, Heights and Two Versions (Hard Version)",2000,1750.0,data structures;dfs and similar;dsu;greedy;implementation;two pointers
+2234,G,"Stripe, Token and Two Players",2700,3250.0,data structures;dp;games
+2240,A,Another Popcount Problem,800,500.0,greedy
+2240,B,AI Finds Nothing Here,1100,1250.0,combinatorics;math
+2240,C,Nim Game Is XOR Game,1300,2000.0,games;greedy
+2240,D,Decidophobia,1600,2250.0,greedy;sortings
+2240,E,Revival,2200,2750.0,constructive algorithms;data structures;math
+2240,F,Hunting the Beast,2500,3500.0,combinatorics;graphs
+2238,A,Another Puzzle from Papyrus,800,500.0,greedy;math;sortings
+2238,B,Crimson Triples,900,750.0,dp;math;number theory
+2238,C,Village Guilds,1400,1250.0,dfs and similar;dp;trees
+2238,D,Storming Arasaka,1500,1500.0,greedy;math;number theory
+2238,E,Cake Trial,2100,2250.0,dp;greedy
+2238,F,Infinite Work,2600,2750.0,combinatorics;graphs;greedy;math;trees
+2246,A,farmpiggie and Subset Sum,800,500.0,constructive algorithms
+2246,B,ezraft and Array,900,750.0,constructive algorithms;number theory
+2246,C,0mar and Alternating Sums,1400,1500.0,combinatorics;dp;math
+2246,D,diss_quack and Array Game,1900,1750.0,bitmasks;brute force;games;greedy
+2246,E,lce4113 and Security Game,2600,2250.0,bitmasks;interactive;math;probabilities
+2246,F,Whoname and Unsorted Array,2900,2750.0,constructive algorithms
+2247,A,Zero Sum,800,500.0,constructive algorithms;dp;number theory
+2247,B,Yet Another Constructive,900,750.0,constructive algorithms
+2247,C,Inversion of a Subsequence,1100,1250.0,greedy;math
+2247,D1,XOR Sorting (Easy Version),1500,1500.0,bitmasks;greedy
+2247,D2,XOR Sorting (Hard Version),2000,1250.0,bitmasks;data structures;greedy
+2247,E,Build a Tree,2300,3000.0,constructive algorithms;trees;two pointers
+2247,F,Paths on a Grid,2900,3500.0,data structures;dp;hashing
+2250,A,Threshold Movement,800,500.0,brute force;implementation;math
+2250,B,String Construction,1000,750.0,constructive algorithms
+2250,C,Rank Subsequence,1300,1500.0,brute force;greedy;implementation
+2250,D,Permutation Cuts,1700,2000.0,combinatorics;implementation;math
+2250,E,Double-Rift Dial,2000,2500.0,data structures;implementation
+2250,F,Xor Permutation Matrix,2300,3000.0,bitmasks;constructive algorithms;math
+2248,A,"You Delete, I Delete",800,500.0,greedy
+2248,B,Merge to Match,1000,1250.0,greedy;sortings
+2248,C,Maximize the Score,1300,1500.0,dp;greedy
+2248,D,Good Pair Queries,1400,1750.0,constructive algorithms;greedy;math
+2248,E,Excuse for Breaks,2000,2500.0,binary search;brute force;greedy;math;two pointers
+2248,F,Matrix Elimination,2500,2500.0,binary search;greedy;math
+2248,G,No Balance Left,3000,3500.0,bitmasks;dp;math;number theory
+2252,A,Boss Fight,800,500.0,data structures;greedy
+2252,B,Always Changing,1100,1000.0,dp;greedy;math;strings
+2252,C,Risky Tower,1400,1250.0,binary search;brute force;data structures;greedy;sortings
+2252,D,Array Replacement,1700,1750.0,greedy;sortings
+2252,E,Generational Triplets,2100,2250.0,bitmasks;combinatorics;dp;math
+2252,F,Spectral Components,2600,2750.0,dfs and similar;dp;greedy;sortings;trees
+2256,A,Three Numbers on the Blackboard,800,500.0,math;sortings
+2256,B,Domino Tiles,1000,1000.0,implementation;math
+2256,C,Hot Potatoes at the Fairy Warehouse,1200,1500.0,brute force;games
+2256,D,A Ribbon for Tomorrow,1600,2000.0,math
+2256,E,Even If the World Turns,2100,2750.0,communication;greedy;interactive;math;number theory
+2256,F,How Long Until Nothing Remains?,2300,3000.0,binary search;bitmasks;greedy;math
+2257,A,Creating Abbreviations,800,500.0,brute force;strings
+2257,B,Gigantomachy,800,750.0,math
+2257,C,Spying on the Beaver,1200,1250.0,constructive algorithms;dfs and similar;dsu;graphs;trees
+2257,D,Bermuda Rectangle,1600,1750.0,binary search;implementation;math;number theory;two pointers
+2257,E,Busy Beaver,2100,2250.0,brute force;data structures;divide and conquer;dp;greedy;implementation;sortings
+2257,F1,Beaver's Jumping Track (Easy Version),2500,2750.0,data structures;dp;matrices
+2257,F2,Beaver's Jumping Track (Hard Version),2700,1000.0,data structures;dp;matrices
+2258,A,Odd Eraser,800,500.0,math
+2258,B1,Carrot Chopdown (Easy Version),900,750.0,brute force;games;math
+2258,B2,Carrot Chopdown (Hard Version),1600,1000.0,brute force;greedy;implementation;math
+2258,C,Far Cities,1600,1250.0,interactive;trees;two pointers
+2258,D,Magic Tiles,2500,2000.0,dp;greedy;implementation
+2258,E,DivMEX,2400,2250.0,data structures;math;number theory
+2258,F,Plus Minus Tree,3000,3000.0,data structures;dfs and similar;dp;graphs;greedy;trees
+2263,A,Min Max Game,800,500.0,games
+2263,B,Min Matrices,900,1000.0,constructive algorithms
+2263,C1,Floor of MEX (Easy Version),1200,750.0,constructive algorithms;greedy
+2263,C2,Floor of MEX (Hard Version),1800,1250.0,dp;games;two pointers
+2263,D,Culling Game,2000,2250.0,data structures;dp;dsu;trees
+2263,E,Traveling the World,2300,2250.0,graphs
+2263,F,PLUSworld,2900,3000.0,graphs;greedy
+2264,A,Rumb Needs a Hand,800,500.0,implementation;sortings;two pointers
+2264,B,Knife's Pill Farm,1000,1250.0,data structures;greedy;math
+2264,C,Madamant's Skating Dynasty,1400,1500.0,combinatorics;math;sortings
+2264,D,Dr. Agos's Dark Mode,1900,2500.0,brute force;chinese remainder theorem;constructive algorithms;math;strings
+2264,E1,A Prime Flood (Easy Version),2200,2000.0,combinatorics;dp;number theory
+2264,E2,A Prime Flood (Hard Version),2700,1500.0,brute force;combinatorics;dp;number theory
+2264,F,Deranged Calculator,2800,3000.0,constructive algorithms;implementation;math
+2267,A,Turn Into a Palindrome,800,250.0,greedy;strings
+2267,B,Fashionable Array,800,500.0,brute force;constructive algorithms;sortings
+2267,C,GCD Treasury,1200,1000.0,greedy;math;number theory
+2267,D,Backrooms Hill,1400,1250.0,constructive algorithms;dp;greedy;sortings;two pointers
+2267,E,Clean Substrings,2000,1750.0,combinatorics;data structures;math
+2267,F1,XOR Transformations (Easy Version),1700,1000.0,bitmasks;brute force;implementation;sortings
+2267,F2,XOR Transformations (Hard Version),2300,2000.0,bitmasks;brute force;data structures;dfs and similar;greedy;math;sortings;strings;trees
+2267,G,New LRT,2600,3000.0,divide and conquer;dp;fft
+2269,A,SauSaGe Bank,800,500.0,greedy;math
+2269,B,KiaKio and Squared Numbers,1000,1000.0,brute force;implementation
+2269,C,K Is Important,1200,1500.0,constructive algorithms;greedy;two pointers
+2269,D,What a SauSaGe! It's All Meat,1500,2000.0,bitmasks;greedy
+2269,E,KiaKio and Energy Intervals,2300,2750.0,binary search;bitmasks;data structures;divide and conquer
+2269,F,AghaBalaSar and Hamed,2600,3250.0,dp
+2274,A,The Projections of Paco,800,500.0,dfs and similar;dp;hashing;implementation;math
+2274,B,Prefix,1100,1250.0,greedy
+2274,C,Lavencia Oranges,1300,1250.0,binary search;constructive algorithms
+2274,D,Robot Championship,1900,1750.0,math;number theory
+2274,E,Matrix Puzzle,2100,2000.0,data structures;matrices
+2274,F,Aura Battle,2600,3000.0,interactive
