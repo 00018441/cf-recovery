@@ -1,0 +1,7 @@
+step,rows before,rows after,removed,reason
+keep official contestants,2767294,2678783,88511,out-of-competition participants have no rating and 58% of their rows are skipped
+drop submissions after the end of the round,2678783,2678782,1,an in-contest submission cannot be later than the round's duration
+drop submissions with no live result,2678782,2584493,94289,compilation errors never ran; for a submission skipped on the pretests the live result cannot be recovered
+select the modelling rows: rejected submissions on a not-yet-passed problem,2584493,1252703,1331790,one row is a rejection before the first pass; all other submissions are left out
+modelling rows: drop contestants with a skipped submission in the round,1252703,1226226,26477,the data does not say why a submission was skipped
+population: at least 3 earlier rounds,1226226,581076,645150,history features need earlier rounds to exist

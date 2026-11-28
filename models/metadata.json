@@ -1,0 +1,107 @@
+{
+  "final_model": "Neural network",
+  "threshold": 0.65,
+  "features": [
+    "minutes_left",
+    "frac_left",
+    "attempt_no",
+    "tests_passed",
+    "run_time_ms",
+    "minutes_since_prev_attempt",
+    "minutes_since_first_attempt",
+    "tests_passed_change",
+    "same_verdict_as_prev",
+    "solved_so_far",
+    "rejections_so_far",
+    "problem_points",
+    "problem_position",
+    "crowd_solvers",
+    "crowd_solve_share",
+    "crowd_pass_rate",
+    "crowd_failed_users",
+    "crowd_recovery_rate",
+    "rating",
+    "hist_rounds",
+    "hist_solved_per_round",
+    "hist_accept_rate",
+    "hist_failed_problems",
+    "hist_recovery_rate",
+    "days_since_last_round",
+    "last_rating_change",
+    "verdict",
+    "language_family"
+  ],
+  "numeric": [
+    "minutes_left",
+    "frac_left",
+    "attempt_no",
+    "tests_passed",
+    "run_time_ms",
+    "minutes_since_prev_attempt",
+    "minutes_since_first_attempt",
+    "tests_passed_change",
+    "same_verdict_as_prev",
+    "solved_so_far",
+    "rejections_so_far",
+    "problem_points",
+    "problem_position",
+    "crowd_solvers",
+    "crowd_solve_share",
+    "crowd_pass_rate",
+    "crowd_failed_users",
+    "crowd_recovery_rate",
+    "rating",
+    "hist_rounds",
+    "hist_solved_per_round",
+    "hist_accept_rate",
+    "hist_failed_problems",
+    "hist_recovery_rate",
+    "days_since_last_round",
+    "last_rating_change"
+  ],
+  "log_features": [
+    "attempt_no",
+    "tests_passed",
+    "run_time_ms",
+    "minutes_since_prev_attempt",
+    "minutes_since_first_attempt",
+    "rejections_so_far",
+    "crowd_solvers",
+    "crowd_failed_users",
+    "hist_rounds",
+    "hist_failed_problems",
+    "days_since_last_round"
+  ],
+  "rounds": {
+    "train": [
+      4,
+      35
+    ],
+    "validation": [
+      36,
+      40
+    ],
+    "test": [
+      41,
+      45
+    ]
+  },
+  "rows": {
+    "raw_submissions": 2767294,
+    "train": 466371,
+    "validation": 64082,
+    "test": 50623
+  },
+  "test_metrics_final": {
+    "ROC-AUC": 0.8573331696231457,
+    "PR-AUC": 0.9135570987397552,
+    "Brier": 0.14358027574568405,
+    "Log loss": 0.4415705081522521,
+    "Accuracy": 0.7806925705706892,
+    "Balanced acc.": 0.7731787533349086,
+    "Precision": 0.8549861721164795,
+    "Recall (TPR)": 0.7981654162743371,
+    "Specificity (TNR)": 0.7481920903954802,
+    "F1": 0.8255992962392786
+  }
+}
