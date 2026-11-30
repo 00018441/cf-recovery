@@ -1,0 +1,9 @@
+[theme]
+base = "light"
+primaryColor = "#4c78a8"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap, sans-serif"
+baseFontSize = 17
+chartCategoricalColors = ["#4c78a8", "#f58518", "#e45756", "#72b7b2", "#54a24b", "#eeca3b", "#b279a2", "#9d755d"]
+
+[browser]
+gatherUsageStats = false
